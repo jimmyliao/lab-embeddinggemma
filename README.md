@@ -32,8 +32,8 @@ Before running this project, ensure you have the following installed and set up:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository_url>
-    cd <repository_name>
+    git clone https://github.com/jimmyliao/lab-embeddinggemma
+    cd lab-embeddinggemma
     ```
     (Note: If you received this project directly, you can skip cloning and proceed to the next step in the project directory.)
 
